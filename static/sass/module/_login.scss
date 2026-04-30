@@ -1,0 +1,38 @@
+@import "mixin";
+
+[class="container"] {
+  [class="login"] {
+    @include boxCon(9999);
+    form {
+      h2 {
+        color: #fff;
+        text-transform: uppercase;
+        font-weight: 800;
+        margin-bottom: 10px;
+      }
+      span {
+        @include icon();
+        [type="text"],
+        [type="password"] {
+          @include kolomInput();
+        }
+      }
+
+      [type="submit"] {
+        @include kolomInputData();
+      }
+      p {
+        margin-top: 30px;
+        color: #fff;
+        a {
+          display: inline-block;
+          text-decoration: none;
+          color: #fff;
+          &:hover {
+            text-decoration: underline;
+          }
+        }
+      }
+    }
+  }
+}

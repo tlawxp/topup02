@@ -1,0 +1,48 @@
+@import "mixin";
+
+[class="container"] {
+  [class="register"] {
+    @include boxCon(999999);
+    display: none;
+    [class="close"] {
+      button {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        background-color: rgba(255, 255, 255, 0.8);
+        color: #000;
+        border: none;
+        font-family: Poppins;
+        padding: 5px 10px;
+        font-size: 1.1em;
+        font-weight: 800;
+        border-radius: 5px;
+        cursor: pointer;
+        box-shadow: 5px 5px 0 rgba(255, 255, 255, 0.4);
+        transition: 0.3s;
+        &:hover {
+          scale: calc(1.1);
+        }
+      }
+    }
+    form {
+      h2 {
+        color: #fff;
+        text-transform: uppercase;
+        font-weight: 800;
+        margin-bottom: 10px;
+      }
+      span {
+        @include icon();
+
+        [type="text"],
+        [type="password"] {
+          @include kolomInput();
+        }
+      }
+      [type="submit"] {
+        @include kolomInputData();
+      }
+    }
+  }
+}

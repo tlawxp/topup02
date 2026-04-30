@@ -1,0 +1,29 @@
+@import "color";
+
+[class="header"] {
+  [class="box"] {
+    [class="btn"] {
+      display: none;
+
+      button[class="btn_src"] {
+        background: none;
+        border-radius: 30px;
+        padding: 5px 5px;
+        color: map-get($color, "White");
+        margin: 0 10px;
+        border: none;
+        font-size: 1.2em;
+      }
+
+      button[class="btn_bars"] {
+        background: none;
+        border-radius: 30px;
+        padding: 5px 5px;
+        color: map-get($color, "White");
+        margin: 0 10px;
+        border: none;
+        font-size: 1.3em;
+      }
+    }
+  }
+}

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="static/sass/main.css" />
+    <!-- <link rel="stylesheet" href="static/fontawesome/css/all.css" />
+    <link rel="stylesheet" href="static/fontawesome/css/fontawesome.css" /> -->
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="login">
+        <form action="" method="post">
+          <h2>login</h2>
+          <span>
+            <i class="fa-solid fa-user"></i>
+            <input
+              type="text"
+              name="username"
+              id="username"
+              placeholder="Masukan username"
+            />
+          </span>
+          <span>
+            <i class="fa-solid fa-lock"></i>
+            <input
+              type="password"
+              name="password"
+              id="password"
+              placeholder="Masukan password"
+            />
+          </span>
+          <button type="submit">
+            <i class="fa-solid fa-paper-plane"></i> Login
+          </button>
+          <p>
+            Belum punya akun >>
+            <a href="#" id="openReg">Daftar</a>
+          </p>
+        </form>
+      </div>
+      <div class="register">
+        <div class="close">
+          <button id="closeReg">X</button>
+        </div>
+        <form action="" method="post">
+          <h2>register</h2>
+          <span>
+            <i class="fa-solid fa-user"></i>
+            <input
+              type="text"
+              name="username"
+              id="username"
+              placeholder="Masukan username"
+            />
+          </span>
+          <span>
+            <i class="fa-solid fa-lock"></i>
+            <input
+              type="password"
+              name="password"
+              id="password"
+              placeholder="Masukan Password"
+            />
+          </span>
+          <span>
+            <i class="fa-solid fa-lock"></i>
+            <input
+              type="password"
+              name="password"
+              id="password"
+              placeholder="Check Password"
+            />
+          </span>
+          <button type="submit">
+            <i class="fa-solid fa-paper-plane"></i> Kirim
+          </button>
+        </form>
+      </div>
+    </div>
+    <div class="footer"></div>
+    <script
+      src="https://kit.fontawesome.com/95173b3ff4.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="static/js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,125 @@
+@import "color";
+
+@media screen and (max-width: 576px) {
+  [class="navbar"] {
+    display: block;
+    [class="logo"] {
+      display: flex;
+    }
+  }
+  [class~="header"] {
+    // border: 1px solid #fff;
+    background-color: rgba(0, 0, 0, 0.5);
+    box-shadow: inherit;
+    width: 100%;
+    // [class="box"] {
+    //   display: none;
+    [class="bgSidebar"] {
+      background-color: map-get($color, "Black");
+      width: 300px;
+      height: 100vh;
+      border-top-right-radius: 20px;
+      border-bottom-right-radius: 20px;
+      [class="box"] {
+        // border: 1px solid white;
+        text-align: left;
+        align-items: left;
+        [class="logo"] {
+          display: flex;
+          // border: 1px solid white;
+          width: 100%;
+          justify-content: space-around;
+          align-items: center;
+          h2 {
+            text-align: left;
+          }
+          [id="btnCloseSidebar"] {
+            display: block;
+            background: none;
+            width: 40px;
+            height: 40px;
+            color: map-get($color, "HotPink");
+            font-size: 1.5em;
+            // border: 2px solid map-get($color, "HotPink");
+            border-radius: 10px;
+            border: none;
+            cursor: pointer;
+          }
+        }
+        [class="search"] {
+          // border: 1px solid white;
+          [type="search"] {
+            width: 200px;
+            &:hover {
+              background: map-get($color, "HotPink");
+              color: map-get($color, "Black");
+              ::placeholder {
+                color: map-get($color, "Black");
+              }
+            }
+          }
+        }
+      }
+      // }
+      ul {
+        // border: 1px solid white;
+        flex-direction: column;
+        // justify-content: left;
+        // align-items: left;
+        li {
+          width: 90%;
+          border: 2px solid map-get($color, "HotPink");
+          margin: 5px 0;
+          border-radius: 20px;
+          padding: 0;
+          transition: 0.3s;
+          // background: map-get($color, "Black");
+          &:hover {
+            border-bottom: 2px solid map-get($color, "HotPink");
+            scale: calc(1.1);
+            background: map-get($color, "HotPink");
+            color: map-get($color, "Black");
+          }
+          a {
+            width: 100%;
+            // border: 1px solid #fff;
+            padding: 10px 10px;
+            border-radius: 20px;
+            &:hover {
+              color: inherit;
+            }
+          }
+          // text-align: start;
+        }
+        li:nth-child(1) {
+          // color: map-get($color, "HotPink");
+          border-bottom: 2px solid map-get($color, "HotPink");
+          a {
+            color: inherit;
+          }
+        }
+      }
+    }
+  }
+
+  [class="content"] {
+    margin: 0 10px;
+    margin-top: 100px;
+
+    [class="list_game"] {
+      [class="h2"] {
+        font-size: 0.8em;
+      }
+    }
+  }
+}
+
+// @media screen and (max-width: 1024px) {
+//   [class="header"] {
+//     [class="box"] {
+//       [class="btn"] {
+//         display: none;
+//       }
+//     }
+//   }
+// }
