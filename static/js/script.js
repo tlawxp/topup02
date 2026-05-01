@@ -1,21 +1,15 @@
-var closeReg = document.querySelector("#closeReg");
-var register = document.querySelector(".register");
-var openReg = document.querySelector("#openReg");
-var boxLog = document.querySelector(".login");
-var sidebar = document.querySelector(".sidebar");
-var btnOpenSidebar = document.querySelector("#btnOpenSidebar");
-var btnCloseSidebar = document.querySelector("#btnCloseSidebar");
+const openReg = document.getElementById("openReg");
+const register = document.getElementsByClassName("register")[0];
+const login = document.getElementsByClassName("login")[0];
+const closeReg = document.getElementById("closeReg");
 
-openReg.onclick = () => {
-  register.style.animation = "openBox 1s ease forwards alternate";
+openReg.addEventListener("click", () => {
+  register.style.animation = "openBox 1s ease forwards";
   register.style.display = "block";
-  boxLog.style.animation = "closeBox 1s ease forwards alternate";
-};
-closeReg.onclick = () => {
-  register.style.animation = "closeBox 1s ease forwards alternate";
-  // register.style.display = "none";
-  boxLog.style.animation = "openBox 1s ease forwards alternate";
-};
-btnCloseSidebar.onclick = () => {
-  sidebar.style.display = "none";
-};
+  login.style.animation = "closeBox 1s ease forwards";
+});
+
+closeReg.addEventListener("click", () => {
+  login.style.animation = "openBox 1s ease forwards";
+  register.style.animation = "closeBox 1s ease forwards";
+});

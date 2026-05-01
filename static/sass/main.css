@@ -86,17 +86,21 @@ html {
 @keyframes openSidebar {
   from {
     left: -300px;
+    opacity: 0;
   }
   to {
     left: 0;
+    opacity: 1;
   }
 }
 @keyframes closeSidebar {
   from {
     left: 0;
+    opacity: 1;
   }
   to {
     left: -300px;
+    opacity: 0;
   }
 }
 @keyframes circle {
@@ -117,52 +121,62 @@ html {
   background-color: rgba(0, 0, 0, 0.6);
   width: 350px;
   padding: 40px 40px;
-  border: 2px solid rgba(255, 255, 255, 0.4);
+  border: 2px solid #FF69B4;
   border-radius: 10px;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
   backdrop-filter: blur(5px);
   -webkit-backdrop-filter: blur(5px);
-  box-shadow: 0 0 20px rgba(0, 0, 0, 0);
+  box-shadow: 0 0 10px #FF69B4;
   z-index: 9999;
 }
 [class=container] [class=login] form h2 {
-  color: #fff;
+  color: #E6E6FA;
   text-transform: uppercase;
   font-weight: 800;
   margin-bottom: 10px;
+  font-size: 1.8em;
 }
 [class=container] [class=login] form span {
   display: flex;
   align-items: center;
   justify-content: center;
   transition: 0.3s;
+  color: #E6E6FA;
 }
 [class=container] [class=login] form span:hover {
   scale: 1.1;
+  color: #0C0E1D;
 }
 [class=container] [class=login] form span i {
   position: absolute;
   margin-right: 180px;
   margin-bottom: -10px;
   z-index: 999;
-  color: #fff;
 }
 [class=container] [class=login] form span [type=text],
 [class=container] [class=login] form span [type=password] {
   width: 220px;
   outline: none;
   border-radius: 5px;
-  border: 2px solid rgba(255, 255, 255, 0.4);
+  border: 2px solid #FF69B4;
   margin-top: 10px;
   padding: 8px 5px;
   padding-left: 30px;
   color: #fff;
-  box-shadow: 5px 5px 0 rgba(255, 255, 255, 0.4);
   background: none;
   font-family: Poppins;
   font-size: 1em;
+}
+[class=container] [class=login] form span [type=text]:hover,
+[class=container] [class=login] form span [type=password]:hover {
+  background: #FF69B4;
+  color: #0C0E1D;
+}
+[class=container] [class=login] form span [type=text]:hover::placeholder,
+[class=container] [class=login] form span [type=password]:hover::placeholder {
+  color: #0C0E1D;
 }
 [class=container] [class=login] form [type=submit] {
   cursor: pointer;
@@ -171,8 +185,7 @@ html {
   padding: 8px 5px;
   margin-top: 10px;
   border: none;
-  background: rgba(255, 255, 255, 0.8);
-  box-shadow: 5px 5px 0 rgba(255, 255, 255, 0.4);
+  background: #FF69B4;
   font-family: Poppins;
   font-size: 1em;
   font-weight: 800;
@@ -183,12 +196,12 @@ html {
 }
 [class=container] [class=login] form p {
   margin-top: 30px;
-  color: #fff;
+  color: #E6E6FA;
 }
 [class=container] [class=login] form p a {
   display: inline-block;
   text-decoration: none;
-  color: #fff;
+  color: #E6E6FA;
 }
 [class=container] [class=login] form p a:hover {
   text-decoration: underline;
@@ -204,14 +217,14 @@ html {
   background-color: rgba(0, 0, 0, 0.6);
   width: 350px;
   padding: 40px 40px;
-  border: 2px solid rgba(255, 255, 255, 0.4);
+  border: 2px solid #FF69B4;
   border-radius: 10px;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
   backdrop-filter: blur(5px);
   -webkit-backdrop-filter: blur(5px);
-  box-shadow: 0 0 20px rgba(0, 0, 0, 0);
+  box-shadow: 0 0 10px #FF69B4;
   z-index: 999999;
   display: none;
 }
@@ -219,7 +232,7 @@ html {
   position: absolute;
   top: 20px;
   right: 20px;
-  background-color: rgba(255, 255, 255, 0.8);
+  background-color: #FF69B4;
   color: #000;
   border: none;
   font-family: Poppins;
@@ -228,48 +241,57 @@ html {
   font-weight: 800;
   border-radius: 5px;
   cursor: pointer;
-  box-shadow: 5px 5px 0 rgba(255, 255, 255, 0.4);
   transition: 0.3s;
 }
 [class=container] [class=register] [class=close] button:hover {
   scale: 1.1;
 }
 [class=container] [class=register] form h2 {
-  color: #fff;
+  color: #E6E6FA;
   text-transform: uppercase;
   font-weight: 800;
   margin-bottom: 10px;
+  font-size: 1.8em;
 }
 [class=container] [class=register] form span {
   display: flex;
   align-items: center;
   justify-content: center;
   transition: 0.3s;
+  color: #E6E6FA;
 }
 [class=container] [class=register] form span:hover {
   scale: 1.1;
+  color: #0C0E1D;
 }
 [class=container] [class=register] form span i {
   position: absolute;
   margin-right: 180px;
   margin-bottom: -10px;
   z-index: 999;
-  color: #fff;
 }
 [class=container] [class=register] form span [type=text],
 [class=container] [class=register] form span [type=password] {
   width: 220px;
   outline: none;
   border-radius: 5px;
-  border: 2px solid rgba(255, 255, 255, 0.4);
+  border: 2px solid #FF69B4;
   margin-top: 10px;
   padding: 8px 5px;
   padding-left: 30px;
   color: #fff;
-  box-shadow: 5px 5px 0 rgba(255, 255, 255, 0.4);
   background: none;
   font-family: Poppins;
   font-size: 1em;
+}
+[class=container] [class=register] form span [type=text]:hover,
+[class=container] [class=register] form span [type=password]:hover {
+  background: #FF69B4;
+  color: #0C0E1D;
+}
+[class=container] [class=register] form span [type=text]:hover::placeholder,
+[class=container] [class=register] form span [type=password]:hover::placeholder {
+  color: #0C0E1D;
 }
 [class=container] [class=register] form [type=submit] {
   cursor: pointer;
@@ -278,8 +300,7 @@ html {
   padding: 8px 5px;
   margin-top: 10px;
   border: none;
-  background: rgba(255, 255, 255, 0.8);
-  box-shadow: 5px 5px 0 rgba(255, 255, 255, 0.4);
+  background: #FF69B4;
   font-family: Poppins;
   font-size: 1em;
   font-weight: 800;
@@ -412,21 +433,7 @@ html {
 }
 
 [class=content] {
-  margin: auto;
-  margin-top: 200px;
-  max-width: 700px;
-}
-[class=content] [class=list_game] {
-  margin-top: 50px;
-}
-[class=content] [class=list_game] [class=h2] {
-  background: #FF69B4;
-  color: #0C0E1D;
-  border-radius: 30px;
-  font-size: 1.2em;
-  padding: 5px 15px;
-  box-shadow: 3px 3px 0 #E6E6FA;
-  border: 2px solid #000;
+  margin-top: 250px;
 }
 
 /* Slideshow container */
@@ -500,10 +507,14 @@ html {
   [class=navbar] [class=logo] {
     display: flex;
   }
+  [class=navbar] [class=logo] button {
+    cursor: pointer;
+  }
   [class~=header] {
     background-color: rgba(0, 0, 0, 0.5);
     box-shadow: inherit;
     width: 100%;
+    display: none;
   }
   [class~=header] [class=bgSidebar] {
     background-color: #0C0E1D;
@@ -543,7 +554,7 @@ html {
     background: #FF69B4;
     color: #0C0E1D;
   }
-  [class~=header] [class=bgSidebar] [class=box] [class=search] [type=search]:hover ::placeholder {
+  [class~=header] [class=bgSidebar] [class=box] [class=search] [type=search]:hover::placeholder {
     color: #0C0E1D;
   }
   [class~=header] [class=bgSidebar] ul {

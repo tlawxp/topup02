@@ -5,6 +5,9 @@
     display: block;
     [class="logo"] {
       display: flex;
+      button {
+        cursor: pointer;
+      }
     }
   }
   [class~="header"] {
@@ -12,6 +15,7 @@
     background-color: rgba(0, 0, 0, 0.5);
     box-shadow: inherit;
     width: 100%;
+    display: none;
     // [class="box"] {
     //   display: none;
     [class="bgSidebar"] {
@@ -53,9 +57,9 @@
             &:hover {
               background: map-get($color, "HotPink");
               color: map-get($color, "Black");
-              ::placeholder {
-                color: map-get($color, "Black");
-              }
+            }
+            &:hover::placeholder {
+              color: map-get($color, "Black");
             }
           }
         }

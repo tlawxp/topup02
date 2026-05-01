@@ -5,10 +5,7 @@
     @include boxCon(9999);
     form {
       h2 {
-        color: #fff;
-        text-transform: uppercase;
-        font-weight: 800;
-        margin-bottom: 10px;
+        @include textH2();
       }
       span {
         @include icon();
@@ -23,11 +20,11 @@
       }
       p {
         margin-top: 30px;
-        color: #fff;
+        color: map-get($color, "White");
         a {
           display: inline-block;
           text-decoration: none;
-          color: #fff;
+          color: map-get($color, "White");
           &:hover {
             text-decoration: underline;
           }
