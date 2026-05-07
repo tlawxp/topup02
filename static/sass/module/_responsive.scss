@@ -50,19 +50,6 @@
             cursor: pointer;
           }
         }
-        [class="search"] {
-          // border: 1px solid white;
-          [type="search"] {
-            width: 200px;
-            &:hover {
-              background: map-get($color, "HotPink");
-              color: map-get($color, "Black");
-            }
-            &:hover::placeholder {
-              color: map-get($color, "Black");
-            }
-          }
-        }
       }
       // }
       ul {
@@ -72,18 +59,17 @@
         // align-items: left;
         li {
           width: 90%;
-          border: 2px solid map-get($color, "HotPink");
+          border-left: 4px solid map-get($color, "HotPink");
           margin: 5px 0;
-          border-radius: 20px;
+          // border-radius: 20px;
           padding: 0;
           transition: 0.3s;
           // background: map-get($color, "Black");
           &:hover {
-            border-bottom: 2px solid map-get($color, "HotPink");
-            scale: calc(1.1);
-            background: map-get($color, "HotPink");
-            color: map-get($color, "Black");
+            border-left: 30px solid map-get($color, "HotPink");
+            border-bottom: inherit;
           }
+
           a {
             width: 100%;
             // border: 1px solid #fff;
@@ -97,7 +83,7 @@
         }
         li:nth-child(1) {
           // color: map-get($color, "HotPink");
-          border-bottom: 2px solid map-get($color, "HotPink");
+          border-bottom: inherit;
           a {
             color: inherit;
           }
@@ -107,12 +93,25 @@
   }
 
   [class="content"] {
-    margin: 0 10px;
+    width: 100%;
+    padding: 10px;
     margin-top: 100px;
 
-    [class="list_game"] {
-      [class="h2"] {
-        font-size: 0.8em;
+    [class="list-topup"] {
+      width: 100%;
+      [class="bgList"] {
+        flex-direction: column;
+        [class="list"] {
+          margin: auto;
+          margin-top: 20px;
+          width: 100%;
+          [class="btn-topup"] {
+            button {
+              width: 300px;
+              padding: 10px;
+            }
+          }
+        }
       }
     }
   }

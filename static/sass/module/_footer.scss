@@ -1,0 +1,14 @@
+@import "color";
+
+[class="footer"] {
+  background: map-get($color, "Black");
+  padding: 30px 15px;
+  // border: 2px solid #fff;
+  // position: fixed;
+  // bottom: 0;
+  width: 100%;
+  z-index: 999;
+  color: map-get($color, "White");
+  text-align: center;
+  text-transform: capitalize;
+}

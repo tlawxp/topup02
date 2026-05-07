@@ -27,14 +27,14 @@
   justify-content: center;
   transition: 0.3s;
   color: map-get($color, "White");
-  &:hover {
-    scale: calc(1.1);
-    color: map-get($color, "Black");
-  }
+  // &:hover {
+  //   scale: calc(1.1);
+  //   color: map-get($color, "Black");
+  // }
   i {
     position: absolute;
     margin-right: 180px;
-    margin-bottom: -10px;
+    margin-bottom: -8px;
     z-index: 999;
     // color: #fff;
   }
@@ -53,22 +53,22 @@
   background: none;
   font-family: Poppins;
   font-size: 1em;
-  // &:focus {
+  &:focus {
+    background: map-get($color, "HotPink");
+    // color: map-get($color, "Black");
+    // border: 2px solid map-get($color, "DeepPink");
+  }
+  // &:focus::placeholder {
+  //   color: map-get($color, "Black");
+  // }
+  // &:hover {
   //   background: map-get($color, "HotPink");
   //   color: map-get($color, "Black");
   //   // border: 2px solid map-get($color, "DeepPink");
   // }
-  // &:focus::placeholder {
+  // &:hover::placeholder {
   //   color: map-get($color, "Black");
   // }
-  &:hover {
-    background: map-get($color, "HotPink");
-    color: map-get($color, "Black");
-    // border: 2px solid map-get($color, "DeepPink");
-  }
-  &:hover::placeholder {
-    color: map-get($color, "Black");
-  }
 }
 @mixin kolomInputData {
   cursor: pointer;
@@ -84,9 +84,9 @@
   font-size: 1em;
   font-weight: 800;
   transition: 0.3s;
-  &:hover {
-    scale: calc(1.1);
-  }
+  // &:hover {
+  //   scale: calc(1.1);
+  // }
 }
 
 @mixin textH2 {

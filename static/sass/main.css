@@ -10,6 +10,14 @@
   font-family: Comic;
   src: url(../font/ComicNeue-Bold.ttf);
 }
+@font-face {
+  font-family: Platonica;
+  src: url(../fonts/Platonica.otf);
+}
+@font-face {
+  font-family: KeeponTruckin;
+  src: url(../fonts/KeeponTruckin.ttf);
+}
 * {
   margin: 0;
   padding: 0;
@@ -46,12 +54,22 @@ body {
   font-family: Poppins;
   color: #E6E6FA;
   background: #0C0E1D;
-  /* background-image: url("../../img/illust_106031896_20241122_144320.png"); */
+  background-image: url("../img/wallpaper.png");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
   overflow-x: hidden;
+}
+
+[class=cover] {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.9);
+  z-index: -9;
 }
 
 html {
@@ -61,6 +79,23 @@ html {
 
 ::placeholder {
   color: #fff;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+/* background track */
+::-webkit-scrollbar-track {
+  background: #1e1e2f;
+  border-radius: 10px;
+} /* bagian yang bisa digeser */
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(45deg, #FF69B4, #FF1493);
+  border-radius: 10px;
+} /* efek hover */
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(45deg, #FF1493, #FF69B4);
 }
 
 @keyframes openBox {
@@ -145,14 +180,10 @@ html {
   transition: 0.3s;
   color: #E6E6FA;
 }
-[class=container] [class=login] form span:hover {
-  scale: 1.1;
-  color: #0C0E1D;
-}
 [class=container] [class=login] form span i {
   position: absolute;
   margin-right: 180px;
-  margin-bottom: -10px;
+  margin-bottom: -8px;
   z-index: 999;
 }
 [class=container] [class=login] form span [type=text],
@@ -169,14 +200,9 @@ html {
   font-family: Poppins;
   font-size: 1em;
 }
-[class=container] [class=login] form span [type=text]:hover,
-[class=container] [class=login] form span [type=password]:hover {
+[class=container] [class=login] form span [type=text]:focus,
+[class=container] [class=login] form span [type=password]:focus {
   background: #FF69B4;
-  color: #0C0E1D;
-}
-[class=container] [class=login] form span [type=text]:hover::placeholder,
-[class=container] [class=login] form span [type=password]:hover::placeholder {
-  color: #0C0E1D;
 }
 [class=container] [class=login] form [type=submit] {
   cursor: pointer;
@@ -190,9 +216,6 @@ html {
   font-size: 1em;
   font-weight: 800;
   transition: 0.3s;
-}
-[class=container] [class=login] form [type=submit]:hover {
-  scale: 1.1;
 }
 [class=container] [class=login] form p {
   margin-top: 30px;
@@ -260,14 +283,10 @@ html {
   transition: 0.3s;
   color: #E6E6FA;
 }
-[class=container] [class=register] form span:hover {
-  scale: 1.1;
-  color: #0C0E1D;
-}
 [class=container] [class=register] form span i {
   position: absolute;
   margin-right: 180px;
-  margin-bottom: -10px;
+  margin-bottom: -8px;
   z-index: 999;
 }
 [class=container] [class=register] form span [type=text],
@@ -284,14 +303,9 @@ html {
   font-family: Poppins;
   font-size: 1em;
 }
-[class=container] [class=register] form span [type=text]:hover,
-[class=container] [class=register] form span [type=password]:hover {
+[class=container] [class=register] form span [type=text]:focus,
+[class=container] [class=register] form span [type=password]:focus {
   background: #FF69B4;
-  color: #0C0E1D;
-}
-[class=container] [class=register] form span [type=text]:hover::placeholder,
-[class=container] [class=register] form span [type=password]:hover::placeholder {
-  color: #0C0E1D;
 }
 [class=container] [class=register] form [type=submit] {
   cursor: pointer;
@@ -305,9 +319,6 @@ html {
   font-size: 1em;
   font-weight: 800;
   transition: 0.3s;
-}
-[class=container] [class=register] form [type=submit]:hover {
-  scale: 1.1;
 }
 
 [class=navbar] {
@@ -339,7 +350,7 @@ html {
 [class~=header] {
   width: 100%;
   border: 1px solid #000;
-  background: rgba(0, 0, 0, 0.3);
+  background: #0C0E1D;
   backdrop-filter: blur(5px);
   -webkit-backdrop-filter: blur(5px);
   position: fixed;
@@ -383,9 +394,14 @@ html {
   font-size: 1em;
   transition: 0.3s;
   font-size: 1em;
+  width: 200px;
 }
 [class~=header] [class=bgSidebar] [class=box] [class=search] [type=search]:hover {
-  scale: 1.1;
+  background: #FF69B4;
+  color: #0C0E1D;
+}
+[class~=header] [class=bgSidebar] [class=box] [class=search] [type=search]:hover::placeholder {
+  color: #0C0E1D;
 }
 [class~=header] [class=bgSidebar] [class=box] [class=search] button {
   background: #0C0E1D;
@@ -433,7 +449,62 @@ html {
 }
 
 [class=content] {
+  width: 500px;
+  margin: auto;
   margin-top: 250px;
+}
+[class=content] h2 {
+  margin-top: 25px;
+  margin-bottom: 25px;
+  font-size: 1.8em;
+  text-transform: uppercase;
+  font-family: KeeponTruckin;
+}
+[class=content] [class=list-topup] {
+  border-top: 2px solid #FF69B4;
+  width: 500px;
+  margin: auto;
+  padding: 20px;
+}
+[class=content] [class=list-topup] [class=bgList] {
+  display: grid;
+}
+[class=content] [class=list-topup] [class=bgList] [class=list] {
+  width: 250px;
+  border: 2px solid #FF69B4;
+  text-align: center;
+  border-radius: 10px;
+  padding: 10px;
+  margin: 0 10px;
+}
+[class=content] [class=list-topup] [class=bgList] [class=list] [class=thumbnel] {
+  width: 100%;
+  margin: auto;
+  padding: 10px;
+}
+[class=content] [class=list-topup] [class=bgList] [class=list] [class=thumbnel] img {
+  width: 100%;
+  min-height: 120px;
+  border-radius: 10px;
+}
+[class=content] [class=list-topup] [class=bgList] [class=list] [class=judul] h2 {
+  font-family: KeeponTruckin;
+}
+[class=content] [class=list-topup] [class=bgList] [class=list] [class=descripsion] {
+  height: 100px;
+  overflow-y: scroll;
+  margin: 10px 8px;
+  text-align: left;
+}
+[class=content] [class=list-topup] [class=bgList] [class=list] [class=btn-topup] button {
+  background: linear-gradient(45deg, #FF69B4, #FF1493);
+  font-size: 1em;
+  text-transform: uppercase;
+  padding: 5px 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
 }
 
 /* Slideshow container */
@@ -441,6 +512,7 @@ html {
   max-width: 500px;
   position: relative;
   margin: auto;
+  margin-bottom: 80px;
 }
 
 /* Hide the images by default */
@@ -500,6 +572,16 @@ html {
     opacity: 1;
   }
 }
+[class=footer] {
+  background: #0C0E1D;
+  padding: 30px 15px;
+  width: 100%;
+  z-index: 999;
+  color: #E6E6FA;
+  text-align: center;
+  text-transform: capitalize;
+}
+
 @media screen and (max-width: 576px) {
   [class=navbar] {
     display: block;
@@ -547,32 +629,19 @@ html {
     border: none;
     cursor: pointer;
   }
-  [class~=header] [class=bgSidebar] [class=box] [class=search] [type=search] {
-    width: 200px;
-  }
-  [class~=header] [class=bgSidebar] [class=box] [class=search] [type=search]:hover {
-    background: #FF69B4;
-    color: #0C0E1D;
-  }
-  [class~=header] [class=bgSidebar] [class=box] [class=search] [type=search]:hover::placeholder {
-    color: #0C0E1D;
-  }
   [class~=header] [class=bgSidebar] ul {
     flex-direction: column;
   }
   [class~=header] [class=bgSidebar] ul li {
     width: 90%;
-    border: 2px solid #FF69B4;
+    border-left: 4px solid #FF69B4;
     margin: 5px 0;
-    border-radius: 20px;
     padding: 0;
     transition: 0.3s;
   }
   [class~=header] [class=bgSidebar] ul li:hover {
-    border-bottom: 2px solid #FF69B4;
-    scale: 1.1;
-    background: #FF69B4;
-    color: #0C0E1D;
+    border-left: 30px solid #FF69B4;
+    border-bottom: inherit;
   }
   [class~=header] [class=bgSidebar] ul li a {
     width: 100%;
@@ -583,16 +652,29 @@ html {
     color: inherit;
   }
   [class~=header] [class=bgSidebar] ul li:nth-child(1) {
-    border-bottom: 2px solid #FF69B4;
+    border-bottom: inherit;
   }
   [class~=header] [class=bgSidebar] ul li:nth-child(1) a {
     color: inherit;
   }
   [class=content] {
-    margin: 0 10px;
+    width: 100%;
+    padding: 10px;
     margin-top: 100px;
   }
-  [class=content] [class=list_game] [class=h2] {
-    font-size: 0.8em;
+  [class=content] [class=list-topup] {
+    width: 100%;
+  }
+  [class=content] [class=list-topup] [class=bgList] {
+    flex-direction: column;
+  }
+  [class=content] [class=list-topup] [class=bgList] [class=list] {
+    margin: auto;
+    margin-top: 20px;
+    width: 100%;
+  }
+  [class=content] [class=list-topup] [class=bgList] [class=list] [class=btn-topup] button {
+    width: 300px;
+    padding: 10px;
   }
 }/*# sourceMappingURL=main.css.map */

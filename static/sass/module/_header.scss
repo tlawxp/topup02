@@ -3,7 +3,8 @@
 [class~="header"] {
   width: 100%;
   border: 1px solid #000;
-  background: rgba(0, 0, 0, 0.3);
+  // background: rgba(0, 0, 0, 0.3);
+  background: map-get($color, "Black");
   backdrop-filter: blur(5px);
   -webkit-backdrop-filter: blur(5px);
   position: fixed;
@@ -51,8 +52,13 @@
           font-size: 1em;
           transition: 0.3s;
           font-size: 1em;
+          width: 200px;
           &:hover {
-            scale: calc(1.1);
+            background: map-get($color, "HotPink");
+            color: map-get($color, "Black");
+          }
+          &:hover::placeholder {
+            color: map-get($color, "Black");
           }
         }
         button {
